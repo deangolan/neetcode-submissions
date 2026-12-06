@@ -824,6 +824,17 @@
     "status": "Accepted",
     "submission_id": 2109713084
   },
+  "insert-new-interval/submission-0.py": {
+    "at": "2026-12-06T00:05:25Z",
+    "file": "submission-0.py",
+    "leetcode_id": 57,
+    "leetcode_slug": "insert-interval",
+    "note": "verbatim (unreviewed map row, cleared by matching signature)",
+    "sha256": "97fcfe2a89295a8656c27cd1762a4020607fe2fa4b9105a01cc1196c9a6d7cd9",
+    "slug": "insert-new-interval",
+    "status": "Accepted",
+    "submission_id": 2210378476
+  },
   "invert-a-binary-tree/submission-0.py": {
     "at": "2026-08-17T05:28:23Z",
     "file": "submission-0.py",
@@ -1263,6 +1274,17 @@
     "slug": "maximum-sum-circular-subarray",
     "status": "Accepted",
     "submission_id": 2093220810
+  },
+  "merge-intervals/submission-0.py": {
+    "at": "2026-12-06T00:06:12Z",
+    "file": "submission-0.py",
+    "leetcode_id": 56,
+    "leetcode_slug": "merge-intervals",
+    "note": "verbatim",
+    "sha256": "fbb9238fef6fa80d8cba2f7dd266528f829936f5e7e2e0daa0d3baf4bd6c40c8",
+    "slug": "merge-intervals",
+    "status": "Accepted",
+    "submission_id": 2210378632
   },
   "merge-triplets-to-form-target/submission-0.py": {
     "at": "2026-08-19T05:26:17Z",
