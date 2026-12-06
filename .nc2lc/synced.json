@@ -1275,6 +1275,17 @@
     "status": "Accepted",
     "submission_id": 2093220810
   },
+  "median-of-two-sorted-arrays/submission-1.py": {
+    "at": "2026-12-06T22:37:52Z",
+    "file": "submission-1.py",
+    "leetcode_id": 4,
+    "leetcode_slug": "median-of-two-sorted-arrays",
+    "note": "verbatim",
+    "sha256": "5d45cca7f7d423d5c9554fe928265c617158220a3bb55f8b1322410f392195ff",
+    "slug": "median-of-two-sorted-arrays",
+    "status": "Accepted",
+    "submission_id": 2211069402
+  },
   "merge-intervals/submission-0.py": {
     "at": "2026-12-06T00:06:12Z",
     "file": "submission-0.py",
