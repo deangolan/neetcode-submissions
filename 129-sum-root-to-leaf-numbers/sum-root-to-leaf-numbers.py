@@ -6,13 +6,15 @@
 #         self.right = right
 class Solution:
     def sumNumbers(self, root: TreeNode | None) -> int:
-        def dfs(n, node):
-            if node.left and node.right:
-                return dfs(n * 10 + node.val, node.left) + dfs(n * 10 + node.val, node.right)
-            elif node.left:
-                return dfs(n * 10 + node.val, node.left)
-            elif node.right:
-                return dfs(n * 10 + node.val, node.right)
-            else:
-                return n * 10 + node.val
-        return dfs(0, root)
+        def dfs(node, total):
+            if not node:
+                return 0
+            
+            total = total * 10 + node.val
+
+            # We have to stop and return total when we would make a call None and always return 0.
+            if not node.left and not node.right:
+                return total
+
+            return dfs(node.left, total) + dfs(node.right, total)
+        return dfs(root, 0)
