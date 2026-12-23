@@ -571,6 +571,17 @@
     "status": "Accepted",
     "submission_id": 2223541307
   },
+  "design-word-search-data-structure/submission-4.py": {
+    "at": "2026-12-23T21:59:07Z",
+    "file": "submission-4.py",
+    "leetcode_id": 211,
+    "leetcode_slug": "design-add-and-search-words-data-structure",
+    "note": "verbatim (unreviewed map row, cleared by matching signature)",
+    "sha256": "5ca4c88cda257bbac90ce146421a34be72f9834e019318e4d14241d1a6d1d70a",
+    "slug": "design-word-search-data-structure",
+    "status": "Accepted",
+    "submission_id": 2223599415
+  },
   "dota2-senate/submission-2.py": {
     "at": "2026-08-03T20:59:20Z",
     "file": "submission-2.py",
