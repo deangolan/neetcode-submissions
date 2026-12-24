@@ -351,6 +351,17 @@
     "status": "Accepted",
     "submission_id": 2104993413
   },
+  "combination-target-sum-ii/submission-0.py": {
+    "at": "2026-12-24T21:47:02Z",
+    "file": "submission-0.py",
+    "leetcode_id": 40,
+    "leetcode_slug": "combination-sum-ii",
+    "note": "verbatim (unreviewed map row, cleared by matching signature)",
+    "sha256": "62a4d50f758df137bce628c11a917f6fdbf639db83b1182d0572af55c0333c1a",
+    "slug": "combination-target-sum-ii",
+    "status": "Accepted",
+    "submission_id": 2224248776
+  },
   "combination-target-sum/submission-0.py": {
     "at": "2026-12-24T21:37:07Z",
     "file": "submission-0.py",
