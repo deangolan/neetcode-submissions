@@ -1792,6 +1792,17 @@
     "status": "Accepted",
     "submission_id": 2114428749
   },
+  "subsets/submission-0.py": {
+    "at": "2026-12-24T21:58:55Z",
+    "file": "submission-0.py",
+    "leetcode_id": 78,
+    "leetcode_slug": "subsets",
+    "note": "verbatim",
+    "sha256": "76285ec63b42dbe6c42865184e2f8c8106c6a92a70c61ff769a9f64c4c97f9f8",
+    "slug": "subsets",
+    "status": "Accepted",
+    "submission_id": 2224250985
+  },
   "subtree-of-a-binary-tree/submission-2.py": {
     "at": "2026-08-07T06:06:35Z",
     "file": "submission-2.py",
