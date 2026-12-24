@@ -362,6 +362,17 @@
     "status": "Accepted",
     "submission_id": 2224246893
   },
+  "combination-target-sum/submission-1.py": {
+    "at": "2026-12-24T21:37:55Z",
+    "file": "submission-1.py",
+    "leetcode_id": 39,
+    "leetcode_slug": "combination-sum",
+    "note": "verbatim (unreviewed map row, cleared by matching signature)",
+    "sha256": "a8bd6f39440249225a5d24173d031db15d36ec16345499f070125a597f5696a3",
+    "slug": "combination-target-sum",
+    "status": "Accepted",
+    "submission_id": 2224247056
+  },
   "concatenation-of-array/submission-0.py": {
     "at": "2026-08-13T05:22:02Z",
     "file": "submission-0.py",
