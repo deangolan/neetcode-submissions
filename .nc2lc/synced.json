@@ -1748,6 +1748,17 @@
     "status": "Accepted",
     "submission_id": 2093224236
   },
+  "search-for-word/submission-0.py": {
+    "at": "2026-12-25T20:40:23Z",
+    "file": "submission-0.py",
+    "leetcode_id": 79,
+    "leetcode_slug": "word-search",
+    "note": "verbatim (unreviewed map row, cleared by matching signature)",
+    "sha256": "7fa9cdec72f144a246eafad7e4623ea5ada86c9b184200611cadd29a50fc6411",
+    "slug": "search-for-word",
+    "status": "Accepted",
+    "submission_id": 2224802249
+  },
   "single-element-in-a-sorted-array/submission-1.py": {
     "at": "2026-08-03T21:38:32Z",
     "file": "submission-1.py",
