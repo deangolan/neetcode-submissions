@@ -791,6 +791,17 @@
     "status": "Accepted",
     "submission_id": 2123149588
   },
+  "generate-parentheses/submission-0.py": {
+    "at": "2026-12-26T11:30:22Z",
+    "file": "submission-0.py",
+    "leetcode_id": 22,
+    "leetcode_slug": "generate-parentheses",
+    "note": "verbatim",
+    "sha256": "08d33889e6e82ad05e78515eba5c96bfb2a588316d626fe96ce935c3274f3de4",
+    "slug": "generate-parentheses",
+    "status": "Accepted",
+    "submission_id": 2225138667
+  },
   "grumpy-bookstore-owner/submission-0.py": {
     "at": "2026-08-28T17:41:44Z",
     "file": "submission-0.py",
